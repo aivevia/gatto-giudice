@@ -43,3 +43,7 @@ Um gato juiz com inteligência artificial, veredictos divertidos e desafios diá
 
 This repository presents the application.
 The source code is proprietary.
+
+## 📲 Download
+
+[![Google Play](https://img.shields.io/badge/Download-Google%20Play-green?logo=googleplay)](https://play.google.com/store/apps/details?id=com.aivevia.gattogiudice)
