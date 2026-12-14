@@ -47,3 +47,9 @@ The source code is proprietary.
 ## 📲 Download
 
 [![Google Play](https://img.shields.io/badge/Download-Google%20Play-green?logo=googleplay)](https://play.google.com/store/apps/details?id=com.aivevia.gattogiudice)
+
+## Galleria
+
+![Gatto Giudice](Immagine%20ChatGPT%2014%20dic%202026%2C%2012_43_16.png)
+![Anteprima](WhatsApp%20Image%202026-11-15%20at%2000.09.08.jpeg)
+![Verdetti](WhatsApp%20Image%202026-11-17%20at%2022.16.05.jpeg)
