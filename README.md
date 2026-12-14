@@ -1,2 +1,45 @@
-# gatto-giudice
-Gatto Giudice by AIVEVIA. Un gatto giudice virtuale con intelligenza artificiale emette verdetti ironici, giudica situazioni quotidiane, risolve dispute divertenti e propone sfide tra utenti. Processo del giorno e intrattenimento interattivo. AI-powered cat judge, funny verdicts, daily challenges and entertainment for Android and iOS.
+
+# 🐱 Gatto Giudice – AIVEVIA
+
+**Il gatto che giudica tutti, senza pietà!**
+
+Gatto Giudice è un'applicazione di intrattenimento basata sull'intelligenza artificiale.
+
+## ⚖️ Funzionalità
+
+- Verdetti ironici generati dall'IA
+- Processo del giorno
+- Sfide tra utenti
+- Situazioni quotidiane e dispute divertenti
+- Condivisione dei verdetti
+- Memoria facoltativa
+- Android e iOS
+
+## 🇬🇧 English
+
+An AI-powered cat judge delivering funny verdicts, daily trials and interactive challenges.
+
+## 🇪🇸 Español
+
+Un gato juez con inteligencia artificial, veredictos divertidos y desafíos diarios.
+
+## 🇵🇹 Português
+
+Um gato juiz com inteligência artificial, veredictos divertidos e desafios diários.
+
+## 📱 Discover Gatto Giudice
+
+[![Official Website](https://img.shields.io/badge/AIVEVIA-Gatto%20Giudice-orange)](https://aivevia.com/?utm_source=github&utm_medium=referral&utm_campaign=gatto-giudice)
+
+## Developed by AIVEVIA
+
+- [Official website](https://aivevia.com/)
+- [GitHub](https://github.com/aivevia)
+- [LinkedIn](https://www.linkedin.com/company/aivevia/)
+
+## Copyright
+
+© 2026 AIVEVIA. All rights reserved.
+
+This repository presents the application.
+The source code is proprietary.
